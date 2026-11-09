@@ -3,6 +3,10 @@
 ## 📖 Project Description
 Clear-Pass is a full-stack web application designed to digitize and streamline the student clearance process for universities and colleges. It replaces the traditional manual "signature sheet" with a strict sequential workflow. Students can track their progress in real-time, and department heads can approve, hold, or reject clearances digitally. Once all departments are cleared, the system automatically generates a downloadable PDF Permit to Enroll with a verification QR code.
 
+
+##Live Link
+https://parcel-tracker.infinityfreeapp.com/systemjd/
+
 ## ✨ Features
 *   **Role-Based Access Control:** Separate dashboards for Students, Department Heads, and Administrators.
 *   **Strict Sequential Workflow:** Students cannot be seen by the next department until the previous one approves them.
